@@ -4,6 +4,7 @@
 
 - 🎓 Completed a 6-month **Data Science On-Job Training at Spinnaker Analytics** (Oct 2025 – Apr 2026), working on client and internal projects
 - 🔍 Interested in: predictive analytics, risk modelling, forecasting, customer and product analytics
+- 💼 Connect on [LinkedIn](https://www.linkedin.com/in/vishalchawla-global)
 
 ## 🛠️ Tech stack
 
