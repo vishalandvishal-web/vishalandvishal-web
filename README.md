@@ -1,10 +1,25 @@
 # Hi, I'm Vishal Chawla 👋
 
-**Data Scientist** · Machine learning, predictive modelling and BI dashboards that turn data into business decisions.
+### Senior Operations & Customer Success Leader · Data Science & Analytics
 
-- 🎓 Completed a 6-month **Data Science On-Job Training at Spinnaker Analytics** (Oct 2025 – Apr 2026), working on client and internal projects
-- 🔍 Interested in: predictive analytics, risk modelling, forecasting, customer and product analytics
+**17+ years** leading large customer, sales and service operations, now combined with **hands-on machine learning and BI**. I build the models and dashboards myself, so I can lead AI-enabled transformation with both business judgement and technical depth.
+
+- 👥 Led **150+ professionals** in consumer lending operations at **Indiabulls / Dhani**
+- 🌍 **13 years** on NETGEAR's international support programme at **Tech Mahindra**, working with US-based clients (including on-site in New York)
+- 🎓 **MBA, Operations Management** + 6-month **Data Scientist on-job training at Spinnaker Analytics** (Oct 2025 – Apr 2026)
+- 🔍 Interested in: operations analytics, customer success, credit risk, forecasting, AI-enabled business transformation
+- 🧭 Open to **Manager / Senior Manager / Director** roles: remote worldwide, 100% travel, international relocation
 - 💼 Connect on [LinkedIn](https://www.linkedin.com/in/vishalchawla-global)
+
+## 🧭 Career journey
+
+| Years | Role | Organisation |
+|---|---|---|
+| 2025 – 2026 | Data Scientist (On-Job Training) | Spinnaker Analytics LLC |
+| 2018 – 2022 | Regional Manager – Sales, Collections & Operations | Indiabulls / Dhani |
+| 2010 – 2018 | Senior Team Leader with Operations Manager responsibilities | Tech Mahindra / vCustomer (NETGEAR) |
+| 2007 – 2010 | Technical / Training Supervisor → Team Leader | Tech Mahindra / vCustomer (NETGEAR) |
+| 2004 – 2007 | Technical Support Engineer → Senior Engineer | Tech Mahindra / vCustomer (NETGEAR) |
 
 ## 🛠️ Tech stack
 
@@ -30,6 +45,13 @@
 | 🌧️ [**Mumbai Rainfall Forecasting**](https://github.com/vishalandvishal-web/mumbai-rainfall-forecasting) | Forecasts monthly rainfall from 120+ years of data | Leakage-free time-series features · 32% lower error than the seasonal baseline |
 | ☀️ [**NY Solar Energy Analysis**](https://github.com/vishalandvishal-web/ny-solar-energy-analysis) | Analyses 218K solar installations & models energy output | Regional/utility insights · Power BI + Tableau dashboards |
 | 📦 [**Product Cluster Analysis**](https://github.com/vishalandvishal-web/product-cluster-analysis) | Segments ~300K retail/warehouse sales records | 4 actionable product segments for inventory & assortment |
+
+## 🎓 Education
+
+- **MBA, Operations Management**, Sikkim Manipal University (2014)
+- **MA, Mass Communication & Journalism**, Alagappa University (2000)
+- **BA, Applied Psychology**, University of Delhi (1997)
+- **AI, Machine Learning & Data Science**: professional certification and applied training
 
 ## 📈 GitHub stats
 
