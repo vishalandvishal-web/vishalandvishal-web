@@ -53,6 +53,3 @@
 - **BA, Applied Psychology**, University of Delhi (1997)
 - **AI, Machine Learning & Data Science**: professional certification and applied training
 
-## 📈 GitHub stats
-
-![Vishal's GitHub stats](https://github-readme-stats.vercel.app/api?username=vishalandvishal-web&show_icons=true&hide_border=true)
