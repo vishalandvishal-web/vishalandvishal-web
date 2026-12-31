@@ -51,5 +51,6 @@
 - **MBA, Operations Management**, Sikkim Manipal University (2014)
 - **MA, Mass Communication & Journalism**, Alagappa University (2000)
 - **BA, Applied Psychology**, University of Delhi (1997)
-- **AI, Machine Learning & Data Science**: professional certification and applied training
+- **AI, Machine Learning & Data Science**, Boston Institute of Analytics (Apr 2025 – Apr 2026)
+- **Postgraduate Diploma in Computer Applications**, NIIT (1996 – 1999)
 
